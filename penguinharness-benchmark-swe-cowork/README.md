@@ -73,15 +73,16 @@ lowers every score on this benchmark. Record which model played the colleague.
 ## Running
 
 Run the commands below from the root of this data repository on Linux x86-64.
-Use a local checkout of the [shared PenguinHarness adapter](https://github.com/Prism-Shadow/penguin-harness-benchmark/tree/5840dc76f8b8eb19569f22317969934be60e18cd/agents)
-at commit `5840dc76f8b8eb19569f22317969934be60e18cd`, the adapter used by the contributor.
+Follow the [shared Harbor run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents).
+Prepare the [shared PenguinHarness adapter](https://github.com/Prism-Shadow/penguin-harness-benchmark/tree/main/agents)
+once per experiment. Set `ADAPTER_DIR` to its absolute path and record the commit used for all trials.
 Set the three colleague variables above and configure the solver model in PenguinHarness.
 Set `SOLVER_MODEL_HOST` to the host of the solver's model API, as seen by the container.
 
 ```bash
-export PYTHONPATH=/absolute/path/to/penguin-harness-benchmark/agents
+export PYTHONPATH="$ADAPTER_DIR"
 BUNDLE="$PWD/penguin-0.2.13-linux-x64.tar.gz"
-sh "$PYTHONPATH/make_install_bundle.sh" "$BUNDLE" 0.2.13
+sh "$ADAPTER_DIR/make_install_bundle.sh" "$BUNDLE" 0.2.13
 uvx --from harbor==0.23.0 harbor run \
   -c penguinharness-benchmark-swe-cowork/job.yaml \
   --ak "install_bundle=$BUNDLE" --allow-agent-host "$SOLVER_MODEL_HOST" \
