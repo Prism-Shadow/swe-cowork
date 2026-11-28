@@ -6,4 +6,5 @@ the [PenguinHarness integration](https://github.com/Prism-Shadow/penguin-harness
 
 - [Tasks](penguinharness-benchmark-swe-cowork/tasks/)
 - [Run with PenguinHarness](penguinharness-benchmark-swe-cowork/README.md#running)
+- [Tools for colleague metrics and workplace image maintenance](tools/)
 - [Upstream release and license notices](penguinharness-benchmark-swe-cowork/SOURCE.md)
