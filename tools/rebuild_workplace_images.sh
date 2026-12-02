@@ -30,7 +30,7 @@
 #   ./rebuild_workplace_images.sh --verify-only # assert the fix is inside the image
 #
 # Remote execution (the images live on the experiment host, not here)
-#   SSH_HOST=user@host TASKS_ROOT=/path/to/penguinharness-benchmark-swe-cowork/tasks ./rebuild_workplace_images.sh 002
+#   SSH_HOST=user@host TASKS_ROOT=/path/to/swe-cowork/tasks ./rebuild_workplace_images.sh 002
 #
 # Environment
 #   SSH_HOST     if set, the build runs on that host over ssh
@@ -43,7 +43,7 @@ set -euo pipefail
 SSH_HOST="${SSH_HOST:-}"
 SSH_PORT="${SSH_PORT:-22}"
 REPO_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P)"
-TASKS_ROOT="${TASKS_ROOT:-$REPO_ROOT/penguinharness-benchmark-swe-cowork/tasks}"
+TASKS_ROOT="${TASKS_ROOT:-$REPO_ROOT/swe-cowork/tasks}"
 PYTHON="${PYTHON:-python3}"
 
 VERIFY_ONLY=0

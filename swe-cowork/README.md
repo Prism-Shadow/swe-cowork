@@ -13,7 +13,7 @@ through an MCP server, plus the board, documents and history that colleague answ
 from. Requirements are cumulative and partly verifiable only through that conversation,
 so the social channel is the task, not decoration.
 
-In PenguinHarness this is **PenguinHarness Benchmark SWE-CoWork**, all 101 tasks.
+In PenguinHarness this is **SWE-CoWork**, all 101 tasks.
 
 ## The tasks are vendored
 
@@ -84,7 +84,7 @@ export PYTHONPATH="$ADAPTER_DIR"
 BUNDLE="$PWD/penguin-0.2.13-linux-x64.tar.gz"
 sh "$ADAPTER_DIR/make_install_bundle.sh" "$BUNDLE" 0.2.13
 uvx --from harbor==0.23.0 harbor run \
-  -c penguinharness-benchmark-swe-cowork/job.yaml \
+  -c swe-cowork/job.yaml \
   --ak "install_bundle=$BUNDLE" --allow-agent-host "$SOLVER_MODEL_HOST" \
   --job-name swe-cowork-attempt-1 -y
 ```

@@ -1,4 +1,4 @@
-# Source of `penguinharness-benchmark-swe-cowork`
+# Source of `swe-cowork`
 
 - Upstream: SWE-CoWork / CoWork-Bench, https://github.com/TokenWave-AI/swe-cowork-bench (public)
 - Paper: https://arxiv.org/abs/2611.20218
@@ -60,6 +60,6 @@ checkout of the upstream project. Both commands should print the same value.
 This checks file paths, contents and executable permissions.
 
 ```bash
-git rev-parse HEAD:penguinharness-benchmark-swe-cowork/tasks
+git rev-parse HEAD:swe-cowork/tasks
 git -C /path/to/swe-cowork-bench rev-parse 97e2ee39ca1663f89928194bf6a69ea436e35336:release/tasks
 ```

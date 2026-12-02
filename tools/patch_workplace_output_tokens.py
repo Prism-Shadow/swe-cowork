@@ -19,7 +19,7 @@ no scoring.
 
 Why a separate tool rather than an edit to the vendored data
 -----------------------------------------------------------
-The data repository's `penguinharness-benchmark-swe-cowork/` tree is vendored
+The data repository's `swe-cowork/` tree is vendored
 byte for byte from the upstream release, and that property is worth keeping: it
 lets a reviewer diff the tree against upstream and see nothing. Keeping the fix
 here means the data stays pristine while the change is still reproducible by
@@ -46,7 +46,7 @@ import shutil
 import sys
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
-DEFAULT_TASKS_ROOT = REPO_ROOT / "penguinharness-benchmark-swe-cowork" / "tasks"
+DEFAULT_TASKS_ROOT = REPO_ROOT / "swe-cowork" / "tasks"
 TARGET_RELATIVE = pathlib.Path("environment") / "workplace-code" / "semantic_colleague.py"
 ORIG_SUFFIX = ".workplace-patch-orig"
 MARKER = "def resolve_max_output_tokens"

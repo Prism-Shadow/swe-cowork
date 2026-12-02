@@ -13,7 +13,7 @@ agents:
       run_timeout: task
       max_turns: -1
 datasets:
-  - path: penguinharness-benchmark-swe-cowork/tasks
+  - path: swe-cowork/tasks
     task_names:
       - 001-task_carapace-sh_carapace-bin_chain_jj_completion_evolution_2023
       - 002-task_stencil_core_chain_001
